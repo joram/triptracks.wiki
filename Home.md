@@ -17,6 +17,7 @@ Features that may some day be built:
 - Itinerary building
 - Invite Participants
 - Food Recipes
+- Weather Forecast
 
 *During:*
 - push tracks
