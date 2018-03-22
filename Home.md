@@ -2,6 +2,7 @@ Welcome to the trip-planner wiki!
 The intent of this project is to help facilitate planning/organizing/executing outdoors trips.
 
 Features that may some day be built:
+
 *Before:*
 - Route Planning
   - browse existing routes
