@@ -15,8 +15,13 @@ Features that may some day be built:
 - Date/time choosing
 - Itinerary building
 - Invite Participants
+- Food Recipes
+
+*During:*
+- push tracks
 
 *After:*
 - Trip Report Builder/Blog
-- Photo Agregation
-- 
+- Tracks pushing
+- Packing List alterations
+- Photo Aggregation
